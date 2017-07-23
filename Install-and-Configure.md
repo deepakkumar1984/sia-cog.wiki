@@ -5,3 +5,6 @@ Steps to install and configure:
 2) cd ml-api
 3) pip install -m requirements.txt
 4) python runserver.py
+
+If it's successful, it will show the URL which need to be used for the API calls
+"Running on http://localhost:5555/ (Press CTRL+C to quit)"
