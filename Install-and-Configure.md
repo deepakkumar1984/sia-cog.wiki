@@ -1,7 +1,7 @@
 I am assuming you are running Ubuntu with python installed. We are supporting Python 2.7 - 3.5
 
 Prerequisite:
-* sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+* sudo apt-get install build-essential libssl-dev libffi-dev python-dev python-tk
 
 Steps to install and configure:
 1) Clone the repo with command: git clone https://github.com/deepakkumar1984/ml-api.git
