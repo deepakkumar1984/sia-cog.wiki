@@ -1,13 +1,40 @@
-I am assuming you are running Ubuntu with python installed. We are supporting Python 2.7 - 3.5
+The below installation instruction are for Ubuntu 16.04 and Python 2.
 
-Prerequisite:
-* sudo apt-get install build-essential libssl-dev libffi-dev python-dev python-tk
+### Clone the repo
+```
+git clone https://github.com/deepakkumar1984/sia-cog.git
+```
 
-Steps to install and configure:
-1) Clone the repo with command: git clone https://github.com/deepakkumar1984/ml-api.git
-2) cd ml-api
-3) sudo pip install -r requirements.txt
-4) python runserver.py
+### Install dependencies
+```
+cd sia-cog
+```
 
-If it's successful, it will show the URL which need to be used for the API calls
-"Running on http://localhost:5555/ (Press CTRL+C to quit)"
+```
+sudo sh installdeb.sh
+```
+
+### Additional Steps
+***************************
+1. Install CUDA and CuDnn for GPU support (Optional): [Follow steps here] (http://www.pyimagesearch.com/2016/07/04/how-to-install-cuda-toolkit-and-cudnn-for-deep-learning)
+
+2. Install MxNet (GPU or CPU) (Required): [Follow steps here] (http://mxnet.io/get_started/install.html)
+
+3. Keras uses Theano as default backend. If you would like to use tensorflow or cntk, please follow the steps in the links provided to install and change the backend as per keras documentation:
+
+
+  a. Tensorflow --> https://www.tensorflow.org/install/
+
+  b. CNTK --> https://docs.microsoft.com/en-us/cognitive-toolkit/Setup-Linux-Python
+
+  c. Change keras backend --> https://keras.io/backend/
+  
+
+
+### Run the server
+
+```
+python runserver.py
+```
+
+If it's successful, it will show the URL which needs to be used for the API calls "Running on http://localhost:5555/ (Press CTRL+C to quit)"
